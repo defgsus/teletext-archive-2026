@@ -15,7 +15,8 @@ There is a new repository every year (to limit the individual sizes):
 - [github.com/defgsus/teletext-archive-2023](https://github.com/defgsus/teletext-archive-2023)
 - [github.com/defgsus/teletext-archive-2024](https://github.com/defgsus/teletext-archive-2024)
 - [github.com/defgsus/teletext-archive-2025](https://github.com/defgsus/teletext-archive-2025)
-- [github.com/defgsus/teletext-archive-2026](https://github.com/defgsus/teletext-archive-2026) (this one)
+- [github.com/defgsus/teletext-archive-2026](https://github.com/defgsus/teletext-archive-2026) **(this one)**
+- [github.com/defgsus/teletext-archive-2027](https://github.com/defgsus/teletext-archive-2027) (the next one)
 
 
 ### scraped stations:
